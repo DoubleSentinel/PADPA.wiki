@@ -21,7 +21,7 @@
     * This isn't so much a puzzle game but a solution game, where there is a problem
         > Protect the planet
     * and the solution is up to the player
-    * As designers, the goal is to come up with various tools the player can have access to and allow them to chose how they use them
+    * As designers, the goal is to come up with various tools the player can have access to and allow them to choose how they use them
   * Defending the planet
     * Players will be given a procedural planet on which there are various resources they can use to
       1. Construct a factory (extractors, combiners, logistics)
