@@ -1,3 +1,4 @@
+# General Design
 * Game style:
   * Multiplayer LAN/online
 
@@ -27,37 +28,29 @@
       2. Combine materials together to produce sub parts
       3. Combine sub parts together to produce defense mechanisms (walls, turrets)
 
-* Rules:
-  * Player-to-Game interactions:
-    * Controls:
-      1. Control a character 
-         * Impersonation control
-           * manually move character (Overcooked style)
-           * camera looks at both character and center of the planet, moves with player
-    * Actions:
-      1. Building
-         * blocks
-           * can be used for maze building (if attacking units can land)
-           * portals can be placed on block sides
-         * belts moves mats / parts
-           * is a block
-           * uphill 
-           * downhill
-           * flat
-         * converters
-           * is a block
-           * raw mats -> processed mats
-           * processed mat(s) -> part / final product
-         * connectors - mechanisms that connect belts are blocks of various shapes and sizes
-           * splitters - splits a belt into even outputs
-           * slides - moving items from a floor to lower floor (low cost, high volume, fast)
-           * elevators - two way floor changer for fragile items (high cost, low volume, slow), must be triggered
-           * portals - probably endgame option (very high cost, no volume, instant, must be placed on walls/blocks)
-      3. Misc
-         * pick up object
-         * rotate object
-         * drop/throw object
-         * dash
-         * jump
-         * interact with blocks
-           * connect portals
+# Mechanics
+* Controls:
+  * manually move character (WASD)
+  * camera looks at both character and center of the planet, moves with player
+* Actions:
+  1. Building
+     * blocks
+         * can be used for maze building
+     * belts moves mats / parts
+	 * is a block
+	 * flat
+     * converters
+	 * is a block
+	 * raw mats -> processed mats
+	 * processed mat(s) -> part / final product
+     * connectors - mechanisms that connect belts are blocks of various shapes and sizes
+	 * splitters - splits a belt into even outputs
+	 * portals
+  2. Character
+     * pick up object
+     * rotate object
+     * drop/throw object
+     * dash
+     * jump
+     * interact with blocks
+* Factory (look at [this](https://drive.google.com/file/d/1NFjiedPFLluAYDokMMyBBpo0vCeW-lOp/view)) 
