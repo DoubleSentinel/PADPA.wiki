@@ -34,9 +34,6 @@
          * Impersonation control
            * manually move character (Overcooked style)
            * camera looks at both character and center of the planet, moves with player
-         * RTS style control
-           * Order character to do something and use pathfinding
-           * camera looks at center of the planet and can be panned around the planet
     * Actions:
       1. Building
          * blocks
@@ -56,19 +53,11 @@
            * slides - moving items from a floor to lower floor (low cost, high volume, fast)
            * elevators - two way floor changer for fragile items (high cost, low volume, slow), must be triggered
            * portals - probably endgame option (very high cost, no volume, instant, must be placed on walls/blocks)
-         * floors? - this might be 2.5D but we could consider floor layering
-           * stairs - to connect floors (lowcost, high volume, average speed, single floor)
-           * spiral stairs - (average cost, low volume, slow, multi floor)
-           * elevators - (high cost, low volume, fast, multi floor)
-           * portals - endgame (very high cost, no volume, instant, single floor, must be placed on blocks)
       3. Misc
          * pick up object
          * rotate object
-         * drop object
-         * throw object?
+         * drop/throw object
          * dash
-           * jump / vault?
+         * jump
          * interact with blocks
-           * call elevator
            * connect portals
-           * to be continued as the development takes place
