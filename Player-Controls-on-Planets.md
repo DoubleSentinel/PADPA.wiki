@@ -18,8 +18,10 @@
 1. Locking
     * Locked: the camera is locked looking at both the player and the center of the planet
         * Movement mode switches to _WASD_
+        * the camera can be slightly moved in a direction with the mouse, still looks at the center
     * Unlocked: the camera is free to be moved around but still looks at the center of the planet
         * Movement mode switches to _click to move_
+        * the camera can be controlled with WASD
     * Toggle: a key is pressed to lock or unlock the camera on the player depending on the current state
     * Hold: a key is pressed and held down to lock the camera on the player
 
