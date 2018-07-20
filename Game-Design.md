@@ -30,7 +30,7 @@
 
 # Mechanics
 * Controls:
-  * manually move character (WASD)
+  * manually move character (WASD) and movement on click
   * camera looks at both character and center of the planet, moves with player
 * Actions:
   1. Building
